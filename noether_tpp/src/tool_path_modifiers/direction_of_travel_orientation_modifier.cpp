@@ -1,4 +1,5 @@
 #include <noether_tpp/tool_path_modifiers/direction_of_travel_orientation_modifier.h>
+#include <noether_tpp/serialization.h>
 
 namespace noether
 {
@@ -47,3 +48,21 @@ ToolPaths DirectionOfTravelOrientationModifier::modify(ToolPaths tool_paths) con
 }
 
 }  // namespace noether
+
+namespace YAML
+{
+/** @cond */
+Node convert<noether::DirectionOfTravelOrientationModifier>::encode(
+    const noether::DirectionOfTravelOrientationModifier& val)
+{
+  return {};
+}
+
+bool convert<noether::DirectionOfTravelOrientationModifier>::decode(const Node& node,
+                                                                    noether::DirectionOfTravelOrientationModifier& val)
+{
+  return true;
+}
+/** @endcond */
+
+}  // namespace YAML
