@@ -11,7 +11,7 @@ public:
   static const QString SETTINGS_KEY_LAST_FILE;
 
   ConfigurableTPPPipelineWidget(std::shared_ptr<const WidgetFactory> loader,
-                                std::string default_configuration_file_directory = "",
+                                std::string default_configuration_file_directory = "/home/lab_user/ros2/sketch_and_grind_dev/src/sketch_and_grind/snp_isu_support/config/scanning_trajectories",
                                 QWidget* parent = nullptr);
 
   void configure(const QString& file);
